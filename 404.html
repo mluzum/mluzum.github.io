@@ -4,6 +4,14 @@ permalink: /404.html
 eyebrow: Error 404
 lead: The page you are looking for does not exist or may have moved.
 ---
+<script>
+(function () {
+  var p = window.location.pathname;
+  if (/^\/(home|hydro|heavy-ion-journal-club)(\/|$)/i.test(p)) {
+    window.location.replace("{{ site.teaching_url }}" + p + window.location.search + window.location.hash);
+  }
+})();
+</script>
 <p>Try one of these pages instead:</p>
 <ul class="not-found-links">
   <li><a href="{{ '/' | relative_url }}">Home</a></li>
