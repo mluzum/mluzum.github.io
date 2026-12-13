@@ -7,12 +7,11 @@ description: >-
   Quark-Gluon Plasma and relativistic heavy-ion collisions.
 email: mluzum@usp.br
 baseurl: ""
-url: "https://mluzum.github.io"
+url: "https://matt.luzum.org"
 lang: en
 
-# Underlying Google Sites URL for course pages and legacy resources
-# (can optionally be switched to "https://teaching.luzum.org" later)
-teaching_url: "https://sites.google.com/luzum.org/matt"
+# Course pages and legacy resources hosted on Google Sites
+teaching_url: "https://teaching.luzum.org"
 
 github_user: mluzum
 site_repository: mluzum/mluzum.github.io
