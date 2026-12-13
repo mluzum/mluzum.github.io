@@ -1,0 +1,36 @@
+---
+title: Teaching
+permalink: /teaching/
+eyebrow: Courses at IFUSP
+lead: Undergraduate and graduate physics courses taught at the Institute of Physics, University of São Paulo.
+---
+{%- assign by_year = site.data.courses | group_by: "year" -%}
+
+<div class="timeline">
+  {%- for year in by_year %}
+  <section class="year-group">
+    <h2 class="year-label">{{ year.name }}</h2>
+    <ol class="talk-list">
+      {%- for c in year.items %}
+      <li class="talk">
+        <div class="talk-date">
+          <span class="talk-month">{{ c.term }}</span>
+        </div>
+        <div class="talk-body">
+          <h3 class="talk-title">
+            {%- if c.path -%}
+              <a href="{{ site.teaching_url }}{{ c.path }}" target="_blank" rel="noopener">{{ c.title }} {% include icon.html name="external" %}</a>
+            {%- else -%}
+              {{ c.title }}
+            {%- endif -%}
+          </h3>
+          <p class="talk-event">
+            <span class="talk-event-name">Institute of Physics, University of São Paulo (IFUSP)</span>
+          </p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</div>

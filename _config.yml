@@ -1,0 +1,39 @@
+title: Matthew Luzum
+short_title: Matthew Luzum
+tagline: Relativistic Heavy-Ion Physics · University of São Paulo
+description: >-
+  Personal academic website of Prof. Matthew Luzum, Associate Professor at the
+  Institute of Physics, University of São Paulo (IFUSP), researching the
+  Quark-Gluon Plasma and relativistic heavy-ion collisions.
+email: mluzum@usp.br
+baseurl: ""
+url: "https://mluzum.github.io"
+lang: en
+
+# Switch this to "https://teaching.luzum.org" once you move the Google Site to teaching.luzum.org
+teaching_url: "https://matt.luzum.org"
+
+github_user: mluzum
+site_repository: mluzum/mluzum.github.io
+
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts/
+  - vendor/
+  - node_modules/
+  - .github/
+  - .jekyll-cache/

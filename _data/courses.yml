@@ -1,0 +1,77 @@
+# Courses taught at IFUSP (University of São Paulo).
+# `path` is appended to `site.teaching_url` (currently https://matt.luzum.org,
+# and easily switched to https://teaching.luzum.org in _config.yml).
+
+- year: 2026
+  term: Semester 2
+  title: Quantum Mechanics I
+  path: /Home/QMI2026
+- year: 2026
+  term: Semester 1
+  title: Quantum Mechanics II
+  path: /Home/qmii2026
+- year: 2025
+  term: Semester 2
+  title: Quantum Mechanics I
+  path: /Home/QMI2025
+- year: 2025
+  term: Semester 1
+  title: Quantum Mechanics II
+  path: /Home/qmii2025
+- year: 2024
+  term: Semester 2
+  title: Quantum Mechanics II
+  path: /Home/MQII2024
+- year: 2024
+  term: Semester 1
+  title: Quantum Mechanics I
+  path: /Home/MQI2024
+- year: 2023
+  term: Semester 2
+  title: Quantum Mechanics II
+  path: /Home/MQII2023
+- year: 2023
+  term: Semester 1
+  title: Quantum Mechanics I
+  path: /Home/MQI2023
+- year: 2022
+  term: Full Year
+  title: Sabbatical year
+- year: 2021
+  term: Semester 2
+  title: Mathematical Physics I
+  path: /Home/FMI2021
+- year: 2021
+  term: Semester 1
+  title: Quantum Mechanics II
+  path: /Home/qmii2021
+- year: 2020
+  term: Semester 2
+  title: Quantum Mechanics I
+  path: /Home/qmi2020
+- year: 2020
+  term: Semester 1
+  title: Quantum Mechanics II
+  path: /Home/qmii2020
+- year: 2019
+  term: Semester 2
+  title: Mathematical Physics I
+  path: /Home/fmi2019
+- year: 2019
+  term: Semester 1
+  title: Mathematical Physics II
+  path: /Home/fm2019
+- year: 2018
+  term: Semesters 1 & 2
+  title: Phenomenology of Relativistic Heavy-Ion Collisions
+- year: 2017
+  term: Semester 2
+  title: Quantum Mechanics I
+  path: /Home/qmi2017
+- year: 2017
+  term: Semester 1
+  title: Quantum Mechanics II
+  path: /Home/qmii2017
+- year: 2016
+  term: Semesters 1 & 2
+  title: Phenomenology of Relativistic Heavy-Ion Collisions

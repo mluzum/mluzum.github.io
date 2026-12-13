@@ -1,0 +1,55 @@
+name: INSPIRE sync
+
+on:
+  schedule:
+    - cron: "23 5 2 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: inspire-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.event_name == 'workflow_dispatch' || github.repository_owner == 'mluzum'
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: automation/inspire-sync
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - run: pip install requests pyyaml
+
+      - name: Sync publications from INSPIRE-HEP
+        run: |
+          set -o pipefail
+          python scripts/update_publications_from_inspirehep.py 2>&1 | tee sync.log
+
+      - name: Open or update pull request
+        run: |
+          if git diff --quiet -- _data/publications.yml; then
+            echo "Publications are already in sync."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.io"
+          git switch -C "$BRANCH"
+          git add _data/publications.yml
+          git commit -m "Sync publications with INSPIRE-HEP ($(date -u +%Y-%m-%d))"
+          git push --force origin "$BRANCH"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --body "Automatic monthly INSPIRE-HEP sync of \`_data/publications.yml\`."
+          else
+            gh pr create --base "${{ github.event.repository.default_branch }}" --head "$BRANCH" \
+              --title "Monthly INSPIRE-HEP sync of publications" \
+              --body "Automatic monthly INSPIRE-HEP sync of \`_data/publications.yml\`."
+          fi

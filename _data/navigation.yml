@@ -1,0 +1,12 @@
+- title: CV
+  url: /cv/
+- title: Publications
+  url: /publications/
+- title: Teaching
+  url: /teaching/
+- title: Presentations
+  url: https://group.luzum.org/presentations/?speaker=Matthew+Luzum
+  external: true
+- title: Research Group
+  url: https://group.luzum.org/
+  external: true

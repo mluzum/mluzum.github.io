@@ -1,0 +1,157 @@
+---
+layout: default
+body_class: page-home
+---
+{%- assign paper_count = 0 -%}
+{%- for cat in site.data.publications -%}
+  {%- assign paper_count = paper_count | plus: cat.items.size -%}
+{%- endfor -%}
+
+<section class="hero" data-hero-mode="static">
+  {% include hero-art.html %}
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <p class="eyebrow eyebrow-hot">Associate Professor · Institute of Physics · University of São Paulo</p>
+    <h1 class="hero-title">
+      Prof. <span class="acro">Matthew Luzum</span>
+    </h1>
+    <p class="hero-lead">
+      Theoretical nuclear physicist in the Department of Mathematical Physics at IFUSP,
+      studying the <em>Quark-Gluon Plasma</em>, relativistic viscous fluid dynamics, nuclear
+      structure, and Bayesian inference in ultra-relativistic heavy-ion collisions.
+    </p>
+    <div class="hero-actions">
+      <a class="button button-hot" href="{{ '/publications/' | relative_url }}">Publications ({{ paper_count }}) {% include icon.html name="arrow" %}</a>
+      <a class="button button-ghost" href="{{ '/cv/' | relative_url }}">CV &amp; Research</a>
+      <a class="button button-ghost" href="https://group.luzum.org/" target="_blank" rel="noopener">Research Group {% include icon.html name="external" %}</a>
+      <a class="button button-ghost" href="{{ '/teaching/' | relative_url }}">Teaching</a>
+    </div>
+
+    <div class="hero-bottom-bar">
+      <p class="member-links" style="margin: 0; font-size: 0.92rem;">
+        <a href="https://inspirehep.net/authors/1019100" target="_blank" rel="noopener">INSPIRE-HEP</a>
+        <a href="https://orcid.org/0000-0002-0367-7055" target="_blank" rel="noopener">{% include icon.html name="orcid" %}ORCID</a>
+        <a href="https://lattes.cnpq.br/3672547273353904" target="_blank" rel="noopener">Lattes (PT)</a>
+        <a href="http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8144030D8&amp;idiomaExibicao=2" target="_blank" rel="noopener">Lattes (EN)</a>
+        <a href="https://arxiv.org/a/luzum_m_1" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://github.com/mluzum" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow">Overview</p>
+      <h2>Research, Group &amp; Collaborations</h2>
+      <p>My research connects QCD theory and relativistic fluid dynamics with experimental measurements of ultra-relativistic nuclear collisions at RHIC and the LHC.</p>
+    </header>
+
+    <div class="collab-grid">
+      <article class="collab-card collab-card-featured">
+        <div>
+          <span class="collab-role">Local Research Group · IFUSP</span>
+          <h3>IFUSP Heavy-Ion Physics Group</h3>
+          <p>Postdocs, PhD, Master's, and undergraduate researchers at the University of São Paulo working on relativistic hydrodynamics, initial conditions, scaled <i>p</i><sub>T</sub> spectra, nuclear structure, and Bayesian inference.</p>
+        </div>
+        <p style="margin: 1rem 0 0;">
+          <a class="link-arrow" href="https://group.luzum.org/" target="_blank" rel="noopener">Visit group.luzum.org {% include icon.html name="external" %}</a>
+        </p>
+      </article>
+
+      <article class="collab-card">
+        <div>
+          <span class="collab-role">Coordinator</span>
+          <h3>The ExTrEMe Collaboration</h3>
+          <p>Multi-institution network (<strong>Ex</strong>periment and <strong>T</strong>heo<strong>r</strong>y in <strong>E</strong>xtreme <strong>M</strong>att<strong>e</strong>r) across Brazilian and international universities investigating heavy-ion collision phenomenology.</p>
+        </div>
+        <p style="margin: 1rem 0 0;">
+          <a class="link-arrow" href="https://www.extreme-collaboration.science" target="_blank" rel="noopener">Visit extreme-collaboration.science {% include icon.html name="external" %}</a>
+        </p>
+      </article>
+
+      <article class="collab-card">
+        <div>
+          <span class="collab-role">SIMS Working Group Convener</span>
+          <h3>JETSCAPE Collaboration</h3>
+          <p>Modular multi-stage event generator and Bayesian inference framework for soft and hard probes of the Quark-Gluon Plasma.</p>
+        </div>
+        <p style="margin: 1rem 0 0;">
+          <a class="link-arrow" href="https://jetscape.org/" target="_blank" rel="noopener">Visit jetscape.org {% include icon.html name="external" %}</a>
+        </p>
+      </article>
+
+      <article class="collab-card">
+        <div>
+          <span class="collab-role">Courses · IFUSP</span>
+          <h3>Teaching &amp; Course Archive</h3>
+          <p>Quantum Mechanics I &amp; II, Mathematical Physics I &amp; II, and Phenomenology of Relativistic Heavy-Ion Collisions at the University of São Paulo (2016–present).</p>
+        </div>
+        <p style="margin: 1rem 0 0;">
+          <a class="link-arrow" href="{{ '/teaching/' | relative_url }}">View courses {% include icon.html name="arrow" %}</a>
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <header class="section-head section-head-sm">
+      <p class="eyebrow">Latest</p>
+      <h2>Recent publications</h2>
+    </header>
+    {%- assign main_pubs = site.data.publications | first -%}
+    {%- assign recent_pubs = main_pubs.items | sort: "year" | reverse -%}
+    <ol class="pub-list pub-list-compact">
+      {%- for p in recent_pubs limit: 5 %}
+      {% include publication.html pub=p category=main_pubs.category %}
+      {%- endfor %}
+    </ol>
+    <p style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 1.5rem;">
+      <a class="link-arrow" href="{{ '/publications/' | relative_url }}">Full publication list ({{ paper_count }}) {% include icon.html name="arrow" %}</a>
+      <a class="link-arrow" href="https://group.luzum.org/presentations/?speaker=Matthew+Luzum" target="_blank" rel="noopener">Presentations &amp; talks {% include icon.html name="external" %}</a>
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <section class="card contact-card">
+        <h2>Contact</h2>
+        <dl class="contact-list">
+          <dt>Email</dt>
+          <dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+          <dt>Office</dt>
+          <dd>Room 3097, Ala Central</dd>
+          <dt>Address</dt>
+          <dd>
+            <address>
+              <a href="https://fmatrm.if.usp.br/" target="_blank" rel="noopener">Department of Mathematical Physics</a><br>
+              <a href="https://portal.if.usp.br/" target="_blank" rel="noopener">Institute of Physics (IFUSP)</a>, <a href="https://www5.usp.br/" target="_blank" rel="noopener">University of São Paulo</a><br>
+              Rua do Matão, 1371, Cidade Universitária, Butantã<br>
+              São Paulo – SP, CEP 05508-090, Brazil
+            </address>
+          </dd>
+        </dl>
+      </section>
+
+      <section class="card contact-card">
+        <h2>Software &amp; Resources</h2>
+        <dl class="contact-list">
+          <dt>Isobar-Sampler</dt>
+          <dd><a href="https://github.com/mluzum/Isobar-Sampler" target="_blank" rel="noopener">github.com/mluzum/Isobar-Sampler</a> — nuclear configuration generator</dd>
+          <dt>MUSIC</dt>
+          <dd><a href="https://github.com/MUSIC-fluid/MUSIC" target="_blank" rel="noopener">github.com/MUSIC-fluid/MUSIC</a> — (3+1)D relativistic viscous hydrodynamics</dd>
+          <dt>UVH2+1 / superSONIC</dt>
+          <dd><a href="{{ site.teaching_url }}/hydro" target="_blank" rel="noopener">UVH2+1 Hydro Code (2010 version)</a></dd>
+          <dt>Journal Club</dt>
+          <dd><a href="{{ site.teaching_url }}/heavy-ion-journal-club" target="_blank" rel="noopener">USP Heavy-Ion Journal Club</a> · <a href="http://qgp.if.usp.br" target="_blank" rel="noopener">Introdução em Português</a></dd>
+        </dl>
+      </section>
+    </div>
+  </div>
+</section>
