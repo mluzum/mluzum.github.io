@@ -10,8 +10,9 @@ baseurl: ""
 url: "https://mluzum.github.io"
 lang: en
 
-# Switch this to "https://teaching.luzum.org" once you move the Google Site to teaching.luzum.org
-teaching_url: "https://matt.luzum.org"
+# Underlying Google Sites URL for course pages and legacy resources
+# (can optionally be switched to "https://teaching.luzum.org" later)
+teaching_url: "https://sites.google.com/luzum.org/matt"
 
 github_user: mluzum
 site_repository: mluzum/mluzum.github.io
