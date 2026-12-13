@@ -365,6 +365,41 @@ main:focus { outline: none; }
 
 .hero-inner { position: relative; }
 
+.hero-profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.hero-portrait {
+  margin: 0;
+  justify-self: end;
+}
+
+.hero-portrait img {
+  width: clamp(170px, 18vw, 230px);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 18px;
+  border: 1px solid rgba(147, 197, 253, 0.28);
+  box-shadow: 0 22px 48px -16px rgba(0, 0, 0, 0.75), 0 0 0 6px rgba(56, 189, 248, 0.08);
+}
+
+@media (max-width: 820px) {
+  .hero-profile {
+    grid-template-columns: 1fr;
+  }
+  .hero-portrait {
+    justify-self: start;
+    order: -1;
+  }
+  .hero-portrait img {
+    width: 148px;
+  }
+}
+
 .hero-title {
   font-size: clamp(2.2rem, 1.2rem + 4.1vw, 4.1rem);
   line-height: 1.05;

@@ -10,34 +10,40 @@ body_class: page-home
 <section class="hero" data-hero-mode="static">
   {% include hero-art.html %}
   <div class="hero-shade" aria-hidden="true"></div>
-  <div class="container hero-inner">
-    <p class="eyebrow eyebrow-hot">Associate Professor · Institute of Physics · University of São Paulo</p>
-    <h1 class="hero-title">
-      Prof. <span class="acro">Matthew Luzum</span>
-    </h1>
-    <p class="hero-lead">
-      Theoretical nuclear physicist in the Department of Mathematical Physics at IFUSP,
-      studying the <em>Quark-Gluon Plasma</em>, relativistic viscous fluid dynamics, nuclear
-      structure, and Bayesian inference in ultra-relativistic heavy-ion collisions.
-    </p>
-    <div class="hero-actions">
-      <a class="button button-hot" href="{{ '/publications/' | relative_url }}">Publications ({{ paper_count }}) {% include icon.html name="arrow" %}</a>
-      <a class="button button-ghost" href="{{ '/cv/' | relative_url }}">CV</a>
-      <a class="button button-ghost" href="https://group.luzum.org/" target="_blank" rel="noopener">Research Group {% include icon.html name="external" %}</a>
-      <a class="button button-ghost" href="{{ '/teaching/' | relative_url }}">Teaching</a>
+  <div class="container hero-inner hero-profile">
+    <div class="hero-copy">
+      <p class="eyebrow eyebrow-hot">Associate Professor · Institute of Physics · University of São Paulo</p>
+      <h1 class="hero-title">
+        Prof. <span class="acro">Matthew Luzum</span>
+      </h1>
+      <p class="hero-lead">
+        Theoretical nuclear physicist in the Department of Mathematical Physics at IFUSP,
+        studying the <em>Quark-Gluon Plasma</em>, relativistic viscous fluid dynamics, nuclear
+        structure, and Bayesian inference in ultra-relativistic heavy-ion collisions.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-hot" href="{{ '/publications/' | relative_url }}">Publications ({{ paper_count }}) {% include icon.html name="arrow" %}</a>
+        <a class="button button-ghost" href="{{ '/cv/' | relative_url }}">CV</a>
+        <a class="button button-ghost" href="https://group.luzum.org/" target="_blank" rel="noopener">Research Group {% include icon.html name="external" %}</a>
+        <a class="button button-ghost" href="{{ '/teaching/' | relative_url }}">Teaching</a>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <p class="member-links" style="margin: 0; font-size: 0.92rem;">
+          <a href="https://inspirehep.net/authors/1054209?ui-citation-summary=true" target="_blank" rel="noopener">INSPIRE-HEP</a>
+          <a href="https://orcid.org/0000-0002-0367-7055" target="_blank" rel="noopener">{% include icon.html name="orcid" %}ORCID</a>
+          <a href="https://lattes.cnpq.br/3672547273353904" target="_blank" rel="noopener">Lattes (PT)</a>
+          <a href="http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8144030D8&amp;idiomaExibicao=2" target="_blank" rel="noopener">Lattes (EN)</a>
+          <a href="https://arxiv.org/a/luzum_m_1" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://github.com/mluzum" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        </p>
+      </div>
     </div>
 
-    <div class="hero-bottom-bar">
-      <p class="member-links" style="margin: 0; font-size: 0.92rem;">
-        <a href="https://inspirehep.net/authors/1054209?ui-citation-summary=true" target="_blank" rel="noopener">INSPIRE-HEP</a>
-        <a href="https://orcid.org/0000-0002-0367-7055" target="_blank" rel="noopener">{% include icon.html name="orcid" %}ORCID</a>
-        <a href="https://lattes.cnpq.br/3672547273353904" target="_blank" rel="noopener">Lattes (PT)</a>
-        <a href="http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8144030D8&amp;idiomaExibicao=2" target="_blank" rel="noopener">Lattes (EN)</a>
-        <a href="https://arxiv.org/a/luzum_m_1" target="_blank" rel="noopener">arXiv</a>
-        <a href="https://github.com/mluzum" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
-      </p>
-    </div>
+    <figure class="hero-portrait">
+      <img src="{{ '/assets/images/matt-luzum.jpg' | relative_url }}" alt="Prof. Matthew Luzum" width="240" height="320">
+    </figure>
   </div>
 </section>
 
