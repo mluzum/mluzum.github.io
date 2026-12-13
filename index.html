@@ -153,9 +153,8 @@ body_class: page-home
       <h2>Recent publications</h2>
     </header>
     {%- assign main_pubs = site.data.publications | first -%}
-    {%- assign recent_pubs = main_pubs.items | sort: "year" | reverse -%}
     <ol class="pub-list pub-list-compact">
-      {%- for p in recent_pubs limit: 5 %}
+      {%- for p in main_pubs.items limit: 5 %}
       {% include publication.html pub=p category=main_pubs.category %}
       {%- endfor %}
     </ol>

@@ -115,8 +115,19 @@ def load_yaml():
         return yaml.safe_load(f) or []
 
 
+def _pub_sort_key(item):
+    year = int(item.get("year") or 0)
+    arxiv = str(item.get("arxiv") or "")
+    m = re.match(r"^(\d{2})(\d{2})\.(\d+)$", arxiv)
+    if m:
+        return (year, 2000 + int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    return (year, year, 0, 0)
+
+
 def save_yaml(data):
     data = [cat for cat in data if cat.get("items")]
+    for cat in data:
+        cat["items"].sort(key=_pub_sort_key, reverse=True)
     with open(PUBLICATIONS_YAML, "w") as f:
         yaml.dump(data, f, sort_keys=False, allow_unicode=True, default_flow_style=False)
     with open(PUBLICATIONS_YAML) as f:

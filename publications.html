@@ -36,10 +36,12 @@ lead: Journal articles, reviews, preprints, conference proceedings, and disserta
       <h2>{{ group.category }}</h2>
       {%- if group.description %}<p>{{ group.description }}</p>{% endif %}
     </header>
-    {%- assign entries = group.items | sort: "year" | reverse %}
+    {%- assign by_year = group.items | group_by: "year" | sort: "name" | reverse %}
     <ol class="pub-list">
-      {%- for p in entries %}
-      {% include publication.html pub=p category=group.category %}
+      {%- for yg in by_year %}
+        {%- for p in yg.items %}
+        {% include publication.html pub=p category=group.category %}
+        {%- endfor %}
       {%- endfor %}
     </ol>
   </section>

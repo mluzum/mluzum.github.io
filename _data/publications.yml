@@ -44,10 +44,6 @@
     venue: J.Phys.G 53, 095105
     doi: 10.1088/1361-6471/aea878
     arxiv: '2508.05292'
-  - year: 2025
-    title: Nuclear Physics Confronts Relativistic Collisions Of Isobars
-    authors: Giacalone, Giuliano et al.
-    arxiv: '2507.01454'
   - year: 2026
     title: Initial-state charge density predicts final-state net charge flow in heavy-ion
       collisions
@@ -55,13 +51,17 @@
     venue: Phys.Lett.B 880, 140806
     doi: 10.1016/j.physletb.2026.140806
     arxiv: '2505.16038'
+  - year: 2026
+    title: Effect of recoils on soft-drop-groomed observables in γ-tagged jets in
+      a multistage approach
+    authors: Tachibana, Y. et al.
+    venue: Phys.Rev.C 113, 034910
+    doi: 10.1103/7qxy-fz41
+    arxiv: '2503.23693'
   - year: 2025
-    title: 'Future Circular Collider Feasibility Study Report: Volume 1, Physics,
-      Experiments, Detectors'
-    authors: FCC Collaboration
-    venue: Eur.Phys.J.C 85, 1468
-    doi: 10.1140/epjc/s10052-025-15077-x
-    arxiv: '2505.00272'
+    title: Nuclear Physics Confronts Relativistic Collisions Of Isobars
+    authors: Giacalone, Giuliano et al.
+    arxiv: '2507.01454'
   - year: 2025
     title: 'Future Circular Collider Feasibility Study Report: Volume 2, Accelerators,
       Technical Infrastructure and Safety'
@@ -75,13 +75,13 @@
     venue: Eur.Phys.J.ST 234, 5113
     doi: 10.1140/epjs/s11734-025-01958-5
     arxiv: '2505.00273'
-  - year: 2026
-    title: Effect of recoils on soft-drop-groomed observables in γ-tagged jets in
-      a multistage approach
-    authors: Tachibana, Y. et al.
-    venue: Phys.Rev.C 113, 034910
-    doi: 10.1103/7qxy-fz41
-    arxiv: '2503.23693'
+  - year: 2025
+    title: 'Future Circular Collider Feasibility Study Report: Volume 1, Physics,
+      Experiments, Detectors'
+    authors: FCC Collaboration
+    venue: Eur.Phys.J.C 85, 1468
+    doi: 10.1140/epjc/s10052-025-15077-x
+    arxiv: '2505.00272'
   - year: 2025
     title: Hybrid Hadronization -- A Study of In-Medium Hadronization of Jets
     authors: JETSCAPE Collaboration
@@ -92,12 +92,6 @@
     venue: Phys.Rev.C 111, 064911
     doi: 10.1103/yyr5-zp16
     arxiv: '2412.19738'
-  - year: 2024
-    title: Effect of causality constraints on Bayesian analyses of heavy-ion collisions
-    authors: Domingues, Thiago S. et al.
-    venue: Phys.Rev.C 110, 064904
-    doi: 10.1103/PhysRevC.110.064904
-    arxiv: '2409.17127'
   - year: 2025
     title: Bayesian inference analysis of jet quenching using inclusive jet and hadron
       suppression measurements
@@ -119,6 +113,12 @@
     doi: 10.1103/2yqq-qfwd
     arxiv: '2406.15208'
   - year: 2024
+    title: Effect of causality constraints on Bayesian analyses of heavy-ion collisions
+    authors: Domingues, Thiago S. et al.
+    venue: Phys.Rev.C 110, 064904
+    doi: 10.1103/PhysRevC.110.064904
+    arxiv: '2409.17127'
+  - year: 2024
     title: 'Initial energy-momentum to final flow: A general framework for heavy-ion
       collisions'
     authors: Sousa, Jefferson, Noronha, Jorge, Luzum, Matthew
@@ -138,16 +138,6 @@
     venue: Phys.Rev.C 109, 064903
     doi: 10.1103/PhysRevC.109.064903
     arxiv: '2307.09641'
-  - year: 2023
-    title: Non-Gaussian transverse momentum fluctuations from impact parameter fluctuations
-    authors: Samanta, Rupam, Picchetti, João Paulo, Luzum, Matthew, Ollitrault, Jean-Yves
-    venue: Phys.Rev.C 108, 024908
-    doi: 10.1103/PhysRevC.108.024908
-    arxiv: '2306.09294'
-  - year: 2023
-    title: Hot QCD White Paper
-    authors: Arslandok, M. et al.
-    arxiv: '2303.17254'
   - year: 2024
     title: Theoretical and experimental constraints for the equation of state of dense
       and hot matter
@@ -161,24 +151,12 @@
     venue: Phys.Rev.C 109, L051902
     doi: 10.1103/PhysRevC.109.L051902
     arxiv: '2303.15323'
-  - year: 2023
-    title: Methods for systematic study of nuclear structure in high-energy collisions
-    authors: Luzum, Matthew, Hippert, Mauricio, Ollitrault, Jean-Yves
-    venue: Eur.Phys.J.A 59, 110
-    doi: 10.1140/epja/s10050-023-01021-8
-    arxiv: '2302.14026'
   - year: 2024
     title: Hard jet substructure in a multistage approach
     authors: JETSCAPE Collaboration
     venue: Phys.Rev.C 110, 044907
     doi: 10.1103/PhysRevC.110.044907
     arxiv: '2301.02485'
-  - year: 2023
-    title: Prehydrodynamic evolution in large and small systems
-    authors: da Silva, Tiago Nunes et al.
-    venue: Phys.Rev.C 107, 044901
-    doi: 10.1103/PhysRevC.107.044901
-    arxiv: '2211.10561'
   - year: 2024
     title: Imaging the initial condition of heavy-ion collisions and nuclear structure
       across the nuclide chart
@@ -186,6 +164,28 @@
     venue: Nucl.Sci.Tech. 35, 220
     doi: 10.1007/s41365-024-01589-w
     arxiv: '2209.11042'
+  - year: 2023
+    title: Non-Gaussian transverse momentum fluctuations from impact parameter fluctuations
+    authors: Samanta, Rupam, Picchetti, João Paulo, Luzum, Matthew, Ollitrault, Jean-Yves
+    venue: Phys.Rev.C 108, 024908
+    doi: 10.1103/PhysRevC.108.024908
+    arxiv: '2306.09294'
+  - year: 2023
+    title: Hot QCD White Paper
+    authors: Arslandok, M. et al.
+    arxiv: '2303.17254'
+  - year: 2023
+    title: Methods for systematic study of nuclear structure in high-energy collisions
+    authors: Luzum, Matthew, Hippert, Mauricio, Ollitrault, Jean-Yves
+    venue: Eur.Phys.J.A 59, 110
+    doi: 10.1140/epja/s10050-023-01021-8
+    arxiv: '2302.14026'
+  - year: 2023
+    title: Prehydrodynamic evolution in large and small systems
+    authors: da Silva, Tiago Nunes et al.
+    venue: Phys.Rev.C 107, 044901
+    doi: 10.1103/PhysRevC.107.044901
+    arxiv: '2211.10561'
   - year: 2023
     title: Multiscale evolution of charmed particles in a nuclear medium
     authors: JETSCAPE Collaboration
@@ -230,6 +230,13 @@
     venue: Phys.Rev.Lett. 126, 242301
     doi: 10.1103/PhysRevLett.126.242301
     arxiv: '2010.03928'
+  - year: 2021
+    title: Pre-hydrodynamic evolution and its signatures in final-state heavy-ion
+      observables
+    authors: Nunes da Silva, Tiago et al.
+    venue: Phys.Rev.C 103, 054906
+    doi: 10.1103/PhysRevC.103.054906
+    arxiv: '2006.02324'
   - year: 2020
     title: Possible octupole deformation of $^{208}$Pb and the ultracentral $v_2$
       to $v_3$ puzzle
@@ -244,13 +251,6 @@
     venue: Phys.Rev.C 102, 064909
     doi: 10.1103/PhysRevC.102.064909
     arxiv: '2006.13358'
-  - year: 2021
-    title: Pre-hydrodynamic evolution and its signatures in final-state heavy-ion
-      observables
-    authors: Nunes da Silva, Tiago et al.
-    venue: Phys.Rev.C 103, 054906
-    doi: 10.1103/PhysRevC.103.054906
-    arxiv: '2006.02324'
   - year: 2020
     title: Rapidity-dependent eccentricity scaling in relativistic heavy-ion collisions
     authors: Franco, Rodrigo, Luzum, Matthew
@@ -361,6 +361,12 @@
     venue: Phys.Rev.C 95, 034901
     doi: 10.1103/PhysRevC.95.034901
     arxiv: '1608.02982'
+  - year: 2017
+    title: Heavy ions at the Future Circular Collider
+    authors: Dainese, A. et al.
+    venue: CERN Yellow Rep., 635
+    doi: 10.23731/CYRM-2017-003.635
+    arxiv: '1605.01389'
   - year: 2016
     title: 'Energy versus centrality dependence of the jet quenching parameter $\hat{q}$
       at RHIC and LHC: a new puzzle?'
@@ -368,12 +374,6 @@
     venue: Eur.Phys.J.C 76, 475
     doi: 10.1140/epjc/s10052-016-4320-5
     arxiv: '1606.04837'
-  - year: 2017
-    title: Heavy ions at the Future Circular Collider
-    authors: Dainese, A. et al.
-    venue: CERN Yellow Rep., 635
-    doi: 10.23731/CYRM-2017-003.635
-    arxiv: '1605.01389'
   - year: 2016
     title: Electromagnetic radiation as a probe of the initial state and of viscous
       dynamics in relativistic nuclear collisions
@@ -401,6 +401,12 @@
     venue: Phys.Rev.C 91, 034902
     doi: 10.1103/PhysRevC.91.034902
     arxiv: '1411.2574'
+  - year: 2015
+    title: Solutions of Conformal Israel-Stewart Relativistic Viscous Fluid Dynamics
+    authors: Marrochio, Hugo et al.
+    venue: Phys.Rev.C 91, 014903
+    doi: 10.1103/PhysRevC.91.014903
+    arxiv: '1307.6130'
   - year: 2014
     title: Transverse momentum structure of pair correlations as a signature of collective
       behavior in small collision systems
@@ -420,12 +426,6 @@
     venue: Phys.Rev.C 89, 014902
     doi: 10.1103/PhysRevC.89.014902
     arxiv: '1311.5339'
-  - year: 2015
-    title: Solutions of Conformal Israel-Stewart Relativistic Viscous Fluid Dynamics
-    authors: Marrochio, Hugo et al.
-    venue: Phys.Rev.C 91, 014903
-    doi: 10.1103/PhysRevC.91.014903
-    arxiv: '1307.6130'
   - year: 2013
     title: Breaking of factorization of two-particle correlations in hydrodynamics
     authors: Gardim, Fernando G., Grassi, Frederique, Luzum, Matthew, Ollitrault,
@@ -441,12 +441,6 @@
     doi: 10.1103/PhysRevC.87.044907
     arxiv: '1209.2323'
   - year: 2012
-    title: Directed flow at midrapidity in $\sqrt{s_{NN}}=2.76$ TeV Pb+Pb collisions
-    authors: Retinskaya, Ekaterina, Luzum, Matthew, Ollitrault, Jean-Yves
-    venue: Phys.Rev.Lett. 108, 252302
-    doi: 10.1103/PhysRevLett.108.252302
-    arxiv: '1203.0931'
-  - year: 2012
     title: Anisotropic flow in event-by-event ideal hydrodynamic simulations of $\sqrt{s_{NN}}=200$
       GeV Au+Au collisions
     authors: Gardim, Fernando G., Grassi, Frederique, Luzum, Matthew, Ollitrault,
@@ -454,6 +448,12 @@
     venue: Phys.Rev.Lett. 109, 202302
     doi: 10.1103/PhysRevLett.109.202302
     arxiv: '1203.2882'
+  - year: 2012
+    title: Directed flow at midrapidity in $\sqrt{s_{NN}}=2.76$ TeV Pb+Pb collisions
+    authors: Retinskaya, Ekaterina, Luzum, Matthew, Ollitrault, Jean-Yves
+    venue: Phys.Rev.Lett. 108, 252302
+    doi: 10.1103/PhysRevLett.108.252302
+    arxiv: '1203.0931'
   - year: 2012
     title: Mapping the hydrodynamic response to the initial geometry in heavy-ion
       collisions
@@ -682,18 +682,18 @@
     doi: 10.1016/j.nuclphysa.2020.121920
     arxiv: '2002.12250'
   - year: 2021
+    title: Jet quenching in a multi-stage Monte Carlo approach
+    authors: JETSCAPE Collaboration
+    venue: Nucl.Phys.A 1005, 122009
+    doi: 10.1016/j.nuclphysa.2020.122009
+    arxiv: '2002.07124'
+  - year: 2021
     title: Effects of initial state fluctuations on the mean transverse momentum
     authors: Gardim, Fernando G., Giacalone, Giuliano, Luzum, Matthew, Ollitrault,
       Jean-Yves
     venue: Nucl.Phys.A 1005, 121999
     doi: 10.1016/j.nuclphysa.2020.121999
     arxiv: '2002.07008'
-  - year: 2021
-    title: Jet quenching in a multi-stage Monte Carlo approach
-    authors: JETSCAPE Collaboration
-    venue: Nucl.Phys.A 1005, 122009
-    doi: 10.1016/j.nuclphysa.2020.122009
-    arxiv: '2002.07124'
   - year: 2021
     title: Multi-stage evolution of heavy quarks in the quark-gluon plasma
     authors: JETSCAPE Collaboration
@@ -814,19 +814,6 @@
     authors: Luzum, Matthew
     venue: J.Phys.Conf.Ser. 446, 012020
     doi: 10.1088/1742-6596/446/1/012020
-  - year: 2012
-    title: 'Initial state fluctuations and final state correlations: Status and open
-      questions'
-    authors: Adare, Andrew, Luzum, Matthew, Petersen, Hannah
-    doi: 10.1088/0031-8949/87/04/048001
-    arxiv: '1212.5388'
-  - year: 2013
-    title: Extracting the shear viscosity of the quark-gluon plasma from flow in ultra-central
-      heavy-ion collisions
-    authors: Luzum, Matthew, Ollitrault, Jean-Yves
-    venue: Nucl.Phys.A 904-905, 377c
-    doi: 10.1016/j.nuclphysa.2013.02.028
-    arxiv: '1210.6010'
   - year: 2013
     title: Characterizing the hydrodynamic response to the initial conditions
     authors: Gardim, Fernando G., Grassi, Frederique, Luzum, Matthew, Ollitrault,
@@ -834,6 +821,19 @@
     venue: Nucl.Phys.A 904-905, 503c
     doi: 10.1016/j.nuclphysa.2013.02.063
     arxiv: '1210.8422'
+  - year: 2013
+    title: Extracting the shear viscosity of the quark-gluon plasma from flow in ultra-central
+      heavy-ion collisions
+    authors: Luzum, Matthew, Ollitrault, Jean-Yves
+    venue: Nucl.Phys.A 904-905, 377c
+    doi: 10.1016/j.nuclphysa.2013.02.028
+    arxiv: '1210.6010'
+  - year: 2012
+    title: 'Initial state fluctuations and final state correlations: Status and open
+      questions'
+    authors: Adare, Andrew, Luzum, Matthew, Petersen, Hannah
+    doi: 10.1088/0031-8949/87/04/048001
+    arxiv: '1212.5388'
   - year: 2011
     title: 'Flow fluctuations and long-range correlations: elliptic flow and beyond'
     authors: Luzum, Matthew
