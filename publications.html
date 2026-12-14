@@ -5,7 +5,24 @@ eyebrow: Full career bibliography
 lead: Journal articles, reviews, preprints, conference proceedings, and dissertation indexed on INSPIRE-HEP.
 ---
 {%- assign total = 0 -%}
-{%- for group in site.data.publications -%}{%- assign total = total | plus: group.items.size -%}{%- endfor -%}
+{%- assign c_indep = 0 -%}
+{%- assign c_extreme = 0 -%}
+{%- assign c_sims = 0 -%}
+{%- assign c_jet = 0 -%}
+{%- assign c_fcc = 0 -%}
+{%- assign c_other = 0 -%}
+{%- for group in site.data.publications -%}
+  {%- assign total = total | plus: group.items.size -%}
+  {%- for p in group.items -%}
+    {%- if p.collaboration == "ExTrEMe" -%}{%- assign c_extreme = c_extreme | plus: 1 -%}
+    {%- elsif p.collaboration == "JETSCAPE (SIMS)" -%}{%- assign c_sims = c_sims | plus: 1 -%}
+    {%- elsif p.collaboration == "JETSCAPE" -%}{%- assign c_jet = c_jet | plus: 1 -%}
+    {%- elsif p.collaboration == "FCC" -%}{%- assign c_fcc = c_fcc | plus: 1 -%}
+    {%- elsif p.collaboration == "Other" -%}{%- assign c_other = c_other | plus: 1 -%}
+    {%- else -%}{%- assign c_indep = c_indep | plus: 1 -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
 
 <nav class="pill-nav" aria-label="External publication profiles" style="margin-bottom: 1.5rem;">
   <a href="https://inspirehep.net/authors/1054209?ui-citation-summary=true" target="_blank" rel="noopener">INSPIRE-HEP {% include icon.html name="external" %}</a>
@@ -20,12 +37,35 @@ lead: Journal articles, reviews, preprints, conference proceedings, and disserta
     <span class="sr-only">Search publications</span>
     <input type="search" placeholder="Search titles, authors, journals, arXiv IDs…" autocomplete="off" data-filter-search>
   </label>
+
   <div class="chips" role="group" aria-label="Filter by category">
     <button type="button" class="chip" aria-pressed="true" data-filter-chip="">All <span class="count">{{ total }}</span></button>
     {%- for group in site.data.publications %}
     <button type="button" class="chip" aria-pressed="false" data-filter-chip="{{ group.category }}">{{ group.category }} <span class="count">{{ group.items.size }}</span></button>
     {%- endfor %}
   </div>
+
+  <div class="filter-row" role="group" aria-label="Include or exclude collaborations">
+    <div class="filter-row-head">
+      <span class="filter-label">Collaborations <small>(click to include / exclude)</small></span>
+      <span class="filter-presets">
+        <button type="button" class="preset-btn" data-collab-preset="all">All</button>
+        <button type="button" class="preset-btn" data-collab-preset="core" title="Independent, ExTrEMe, and JETSCAPE (SIMS)">Core work</button>
+        <button type="button" class="preset-btn" data-collab-preset="none" title="Exclude all collaboration papers">No collaborations</button>
+      </span>
+    </div>
+    <div class="chips">
+      <button type="button" class="chip chip-toggle" aria-pressed="true" data-collab-toggle="Independent">Independent <span class="count">{{ c_indep }}</span></button>
+      <button type="button" class="chip chip-toggle" aria-pressed="true" data-collab-toggle="ExTrEMe">ExTrEMe <span class="count">{{ c_extreme }}</span></button>
+      <button type="button" class="chip chip-toggle" aria-pressed="true" data-collab-toggle="JETSCAPE (SIMS)">JETSCAPE (SIMS) <span class="count">{{ c_sims }}</span></button>
+      <button type="button" class="chip chip-toggle" aria-pressed="true" data-collab-toggle="JETSCAPE">JETSCAPE (other) <span class="count">{{ c_jet }}</span></button>
+      <button type="button" class="chip chip-toggle" aria-pressed="true" data-collab-toggle="FCC">FCC <span class="count">{{ c_fcc }}</span></button>
+      {%- if c_other > 0 %}
+      <button type="button" class="chip chip-toggle" aria-pressed="true" data-collab-toggle="Other">Other collabs <span class="count">{{ c_other }}</span></button>
+      {%- endif %}
+    </div>
+  </div>
+
   <p class="filter-status" aria-live="polite" data-filter-status></p>
 </div>
 

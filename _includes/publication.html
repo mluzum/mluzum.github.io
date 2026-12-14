@@ -8,7 +8,7 @@
 {%- if p.doi -%}{%- assign href = p.doi | prepend: "https://doi.org/" -%}
 {%- elsif p.arxiv -%}{%- assign href = p.arxiv | prepend: "https://arxiv.org/abs/" -%}
 {%- elsif p.url -%}{%- assign href = p.url -%}{%- endif -%}
-<li class="pub" data-category="{{ include.category }}">
+<li class="pub" data-category="{{ include.category }}" data-collab="{{ p.collaboration | default: 'Independent' }}">
   <div class="pub-year">{{ p.year }}</div>
   <div class="pub-body">
     <h3 class="pub-title">
@@ -22,8 +22,9 @@
       {%- if p.advisor %}<span class="pub-note">Advisor: {{ p.advisor }}</span>{% endif -%}
     </p>
     {%- endif %}
-    {%- if p.doi or p.arxiv or p.url %}
+    {%- if p.collaboration or p.doi or p.arxiv or p.url %}
     <p class="pub-ids">
+      {%- if p.collaboration %}<span class="collab-pill" data-collab-tag="{{ p.collaboration | slugify }}">{{ p.collaboration }}</span>{% endif -%}
       {%- if p.doi %}<a class="id-pill" href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener"><span class="id-kind">DOI</span>{{ p.doi }}</a>{% endif -%}
       {%- if p.arxiv %}<a class="id-pill" href="https://arxiv.org/abs/{{ p.arxiv }}" target="_blank" rel="noopener"><span class="id-kind">arXiv</span>{{ p.arxiv }}</a>{% endif -%}
       {%- if p.url %}<a class="id-pill" href="{{ p.url }}" target="_blank" rel="noopener"><span class="id-kind">Repository</span>{% include icon.html name="external" %}</a>{% endif -%}

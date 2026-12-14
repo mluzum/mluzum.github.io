@@ -180,10 +180,14 @@
     var menuRoot = root.querySelector("[data-filter-menu]");
     var menuParam = menuRoot ? menuRoot.getAttribute("data-filter-menu") : null;
     var chips = Array.prototype.slice.call(root.querySelectorAll("[data-filter-chip]"));
+    var collabToggles = Array.prototype.slice.call(root.querySelectorAll("[data-collab-toggle]"));
+    var collabPresets = Array.prototype.slice.call(root.querySelectorAll("[data-collab-preset]"));
     var status = root.querySelector("[data-filter-status]");
     var empty = document.querySelector("[data-filter-empty]");
 
     var texts = items.map(function (el) { return normalize(el.textContent); });
+    var allCollabs = collabToggles.map(function (c) { return c.getAttribute("data-collab-toggle"); });
+    var hiddenCollabs = {};
     var state = { q: "", chip: "", menu: "" };
 
     var menu = menuRoot ? setupMenu(menuRoot, function (value) { state.menu = value; apply(); }) : null;
@@ -191,12 +195,18 @@
     var params = new URLSearchParams(window.location.search);
     state.q = params.get("q") || "";
     state.chip = params.get(chipParam) || "";
+    if (params.get("hide")) {
+      params.get("hide").split(",").forEach(function (h) {
+        if (allCollabs.indexOf(h) !== -1) hiddenCollabs[h] = true;
+      });
+    }
     if (search) search.value = state.q;
     if (menu) state.menu = menu.set(params.get(menuParam) || "", false);
 
     function syncUrl() {
       var p = new URLSearchParams(window.location.search);
-      [["q", state.q], [chipParam, state.chip], [menuParam, state.menu]].forEach(function (kv) {
+      var hiddenList = allCollabs.filter(function (c) { return hiddenCollabs[c]; });
+      [["q", state.q], [chipParam, state.chip], [menuParam, state.menu], ["hide", hiddenList.join(",")]].forEach(function (kv) {
         if (!kv[0]) return;
         if (kv[1]) p.set(kv[0], kv[1]); else p.delete(kv[0]);
       });
@@ -208,8 +218,10 @@
       var terms = normalize(state.q).split(/\s+/).filter(Boolean);
       var shown = 0;
       items.forEach(function (el, idx) {
+        var collab = el.getAttribute("data-collab") || "Independent";
         var ok = (!state.chip || el.getAttribute(chipAttr) === state.chip) &&
           (!state.menu || el.getAttribute("data-speaker") === state.menu) &&
+          (!collabToggles.length || !hiddenCollabs[collab]) &&
           terms.every(function (t) { return texts[idx].indexOf(t) !== -1; });
         el.hidden = !ok;
         if (ok) shown++;
@@ -220,7 +232,12 @@
       chips.forEach(function (c) {
         c.setAttribute("aria-pressed", String(c.getAttribute("data-filter-chip") === state.chip));
       });
-      var filtered = state.q || state.chip || state.menu;
+      collabToggles.forEach(function (c) {
+        var val = c.getAttribute("data-collab-toggle");
+        c.setAttribute("aria-pressed", String(!hiddenCollabs[val]));
+      });
+      var hasHidden = Object.keys(hiddenCollabs).some(function (k) { return hiddenCollabs[k]; });
+      var filtered = state.q || state.chip || state.menu || hasHidden;
       if (status) status.textContent = filtered ? "Showing " + shown + " of " + items.length + " " + noun + "." : "";
       if (empty) empty.hidden = shown !== 0;
       syncUrl();
@@ -233,6 +250,30 @@
       c.addEventListener("click", function () {
         var value = c.getAttribute("data-filter-chip");
         state.chip = state.chip === value ? "" : value;
+        apply();
+      });
+    });
+    collabToggles.forEach(function (c) {
+      c.addEventListener("click", function () {
+        var val = c.getAttribute("data-collab-toggle");
+        if (hiddenCollabs[val]) delete hiddenCollabs[val];
+        else hiddenCollabs[val] = true;
+        apply();
+      });
+    });
+    collabPresets.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var preset = btn.getAttribute("data-collab-preset");
+        hiddenCollabs = {};
+        if (preset === "core") {
+          allCollabs.forEach(function (v) {
+            if (v !== "Independent" && v !== "ExTrEMe" && v !== "JETSCAPE (SIMS)") hiddenCollabs[v] = true;
+          });
+        } else if (preset === "none") {
+          allCollabs.forEach(function (v) {
+            if (v !== "Independent") hiddenCollabs[v] = true;
+          });
+        }
         apply();
       });
     });

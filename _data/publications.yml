@@ -10,6 +10,7 @@
     title: Are hybrid hydrodynamic models missing soft-pion physics?
     authors: Ferreira, Osvaldo et al.
     arxiv: '2611.18290'
+    collaboration: ExTrEMe
   - year: 2026
     title: Constrained functional priors for Bayesian inference of hot QCD matter
     authors: Guimarães, G., Perin, L., Luzum, M.
@@ -25,6 +26,7 @@
     title: The shape of transverse momentum spectra in hybrid hydrodynamic models
     authors: Domingues, Thiago S. et al.
     arxiv: '2602.22490'
+    collaboration: ExTrEMe
   - year: 2026
     title: Longitudinal dynamics of large and small systems from a 3D Bayesian calibration
       of RHIC top-energy collision data
@@ -32,12 +34,14 @@
     venue: Phys.Rev.C 114, 014905
     doi: 10.1103/7kjw-vfgp
     arxiv: '2601.17234'
+    collaboration: JETSCAPE (SIMS)
   - year: 2026
     title: Transport-based initial conditions for heavy-ion collisions at finite densities
     authors: JETSCAPE Collaboration
     venue: Phys.Rev.C 113, 024907
     doi: 10.1103/nvyy-kxhd
     arxiv: '2510.06996'
+    collaboration: JETSCAPE (SIMS)
   - year: 2026
     title: A resummed hydrodynamic description of relativistic heavy-ion collisions
     authors: Chiu, Cheng, Denicol, Gabriel, Luzum, Matthew, Shen, Chun
@@ -69,12 +73,14 @@
     venue: Eur.Phys.J.ST 234, 5713
     doi: 10.1140/epjs/s11734-025-01967-4
     arxiv: '2505.00274'
+    collaboration: FCC
   - year: 2025
     title: Future Circular Collider Feasibility Study Report
     authors: FCC Collaboration
     venue: Eur.Phys.J.ST 234, 5113
     doi: 10.1140/epjs/s11734-025-01958-5
     arxiv: '2505.00273'
+    collaboration: FCC
   - year: 2025
     title: 'Future Circular Collider Feasibility Study Report: Volume 1, Physics,
       Experiments, Detectors'
@@ -82,16 +88,19 @@
     venue: Eur.Phys.J.C 85, 1468
     doi: 10.1140/epjc/s10052-025-15077-x
     arxiv: '2505.00272'
+    collaboration: FCC
   - year: 2025
     title: Hybrid Hadronization -- A Study of In-Medium Hadronization of Jets
     authors: JETSCAPE Collaboration
     arxiv: '2501.16482'
+    collaboration: JETSCAPE
   - year: 2025
     title: Hard-photon-triggered jets in p-p and A-A collisions
     authors: JETSCAPE Collaboration
     venue: Phys.Rev.C 111, 064911
     doi: 10.1103/yyr5-zp16
     arxiv: '2412.19738'
+    collaboration: JETSCAPE
   - year: 2025
     title: Bayesian inference analysis of jet quenching using inclusive jet and hadron
       suppression measurements
@@ -105,6 +114,7 @@
     venue: Phys.Rev.C 112, 014905
     doi: 10.1103/r8jt-1xpk
     arxiv: '2407.17443'
+    collaboration: JETSCAPE
   - year: 2025
     title: Universality of scaled particle spectra in ultrarelativistic heavy-ion
       collisions
@@ -112,12 +122,14 @@
     venue: Phys.Rev.C 112, 064922
     doi: 10.1103/2yqq-qfwd
     arxiv: '2406.15208'
+    collaboration: ExTrEMe
   - year: 2024
     title: Effect of causality constraints on Bayesian analyses of heavy-ion collisions
     authors: Domingues, Thiago S. et al.
     venue: Phys.Rev.C 110, 064904
     doi: 10.1103/PhysRevC.110.064904
     arxiv: '2409.17127'
+    collaboration: ExTrEMe
   - year: 2024
     title: 'Initial energy-momentum to final flow: A general framework for heavy-ion
       collisions'
@@ -131,6 +143,7 @@
     venue: Phys.Rev.C 109, 034908
     doi: 10.1103/PhysRevC.109.034908
     arxiv: '2311.02210'
+    collaboration: ExTrEMe
   - year: 2024
     title: New metric improving Bayesian calibration of a multistage approach studying
       hadron and inclusive jet suppression
@@ -138,6 +151,7 @@
     venue: Phys.Rev.C 109, 064903
     doi: 10.1103/PhysRevC.109.064903
     arxiv: '2307.09641'
+    collaboration: JETSCAPE
   - year: 2024
     title: Theoretical and experimental constraints for the equation of state of dense
       and hot matter
@@ -145,6 +159,7 @@
     venue: Living Rev.Rel. 27, 3
     doi: 10.1007/s41114-024-00049-6
     arxiv: '2303.17021'
+    collaboration: Other
   - year: 2024
     title: Thermalization at the femtoscale seen in high-energy Pb+Pb collisions
     authors: Samanta, Rupam et al.
@@ -157,6 +172,7 @@
     venue: Phys.Rev.C 110, 044907
     doi: 10.1103/PhysRevC.110.044907
     arxiv: '2301.02485'
+    collaboration: JETSCAPE
   - year: 2024
     title: Imaging the initial condition of heavy-ion collisions and nuclear structure
       across the nuclide chart
@@ -186,18 +202,21 @@
     venue: Phys.Rev.C 107, 044901
     doi: 10.1103/PhysRevC.107.044901
     arxiv: '2211.10561'
+    collaboration: ExTrEMe
   - year: 2023
     title: Multiscale evolution of charmed particles in a nuclear medium
     authors: JETSCAPE Collaboration
     venue: Phys.Rev.C 107, 054901
     doi: 10.1103/PhysRevC.107.054901
     arxiv: '2208.00983'
+    collaboration: JETSCAPE
   - year: 2023
     title: Inclusive jet and hadron suppression in a multistage approach
     authors: JETSCAPE Collaboration
     venue: Phys.Rev.C 107, 034911
     doi: 10.1103/PhysRevC.107.034911
     arxiv: '2204.01163'
+    collaboration: JETSCAPE
   - year: 2023
     title: Assessing the ultracentral flow puzzle in hydrodynamic modeling of heavy-ion
       collisions
@@ -205,6 +224,7 @@
     venue: Phys.Rev.C 107, 044907
     doi: 10.1103/PhysRevC.107.044907
     arxiv: '2203.17011'
+    collaboration: ExTrEMe
   - year: 2022
     title: Role of bulk viscosity in deuteron production in ultrarelativistic nuclear
       collisions
@@ -212,6 +232,7 @@
     venue: Phys.Rev.C 106, 064901
     doi: 10.1103/PhysRevC.106.064901
     arxiv: '2203.08286'
+    collaboration: JETSCAPE (SIMS)
   - year: 2021
     title: Predictions for flow harmonic distributions and flow factorization ratios
       at RHIC
@@ -223,6 +244,7 @@
     venue: Phys.Rev.C 103, 054904
     doi: 10.1103/PhysRevC.103.054904
     arxiv: '2011.01430'
+    collaboration: JETSCAPE (SIMS)
   - year: 2021
     title: Phenomenological constraints on the transport properties of QCD matter
       with data-driven model averaging
@@ -230,6 +252,7 @@
     venue: Phys.Rev.Lett. 126, 242301
     doi: 10.1103/PhysRevLett.126.242301
     arxiv: '2010.03928'
+    collaboration: JETSCAPE (SIMS)
   - year: 2021
     title: Pre-hydrodynamic evolution and its signatures in final-state heavy-ion
       observables
@@ -237,6 +260,7 @@
     venue: Phys.Rev.C 103, 054906
     doi: 10.1103/PhysRevC.103.054906
     arxiv: '2006.02324'
+    collaboration: ExTrEMe
   - year: 2020
     title: Possible octupole deformation of $^{208}$Pb and the ultracentral $v_2$
       to $v_3$ puzzle
@@ -251,6 +275,7 @@
     venue: Phys.Rev.C 102, 064909
     doi: 10.1103/PhysRevC.102.064909
     arxiv: '2006.13358'
+    collaboration: ExTrEMe
   - year: 2020
     title: Rapidity-dependent eccentricity scaling in relativistic heavy-ion collisions
     authors: Franco, Rodrigo, Luzum, Matthew
@@ -271,6 +296,7 @@
     venue: Phys.Rev.C 101, 034903
     doi: 10.1103/PhysRevC.101.034903
     arxiv: '1906.08915'
+    collaboration: ExTrEMe
   - year: 2019
     title: $p_T$-dependent particle number fluctuations from principal-component analyses
       in hydrodynamic simulations of heavy-ion collisions
@@ -297,21 +323,25 @@
     authors: FCC Collaboration
     venue: Eur.Phys.J.ST 228, 1109
     doi: 10.1140/epjst/e2019-900088-6
+    collaboration: FCC
   - year: 2019
     title: 'FCC-hh: The Hadron Collider'
     authors: FCC Collaboration
     venue: Eur.Phys.J.ST 228, 755
     doi: 10.1140/epjst/e2019-900087-0
+    collaboration: FCC
   - year: 2019
     title: 'FCC-ee: The Lepton Collider'
     authors: FCC Collaboration
     venue: Eur.Phys.J.ST 228, 261
     doi: 10.1140/epjst/e2019-900045-4
+    collaboration: FCC
   - year: 2019
     title: FCC Physics Opportunities
     authors: FCC Collaboration
     venue: Eur.Phys.J.C 79, 474
     doi: 10.1140/epjc/s10052-019-6904-3
+    collaboration: FCC
   - year: 2018
     title: Particle multiplicities in the central region of high-energy collisions
       from $k_T$-factorization with running coupling corrections
@@ -557,6 +587,7 @@
       heavy-ion collisions
     authors: Domingues, Thiago S., Luzum, Matthew
     arxiv: '2603.15891'
+    collaboration: ExTrEMe
   - year: 2026
     title: Probing the onset of collectivity via scaled particle spectra in ultrarelativistic
       nuclear collisions
@@ -564,6 +595,7 @@
     venue: EPJ Web Conf. 364, 04011
     doi: 10.1051/epjconf/202636404011
     arxiv: '2508.21176'
+    collaboration: ExTrEMe
   - year: 2025
     title: Interplay of prompt and non-prompt photons in photon-triggered jet observables
     authors: Sirimanna, Chathuranga et al.
@@ -583,6 +615,7 @@
     venue: EPJ Web Conf. 296, 11008
     doi: 10.1051/epjconf/202429611008
     arxiv: '2401.17259'
+    collaboration: JETSCAPE
   - year: 2024
     title: Measuring jet quenching with a Bayesian inference analysis of hadron and
       jet data by JETSCAPE
@@ -590,6 +623,7 @@
     venue: EPJ Web Conf. 296, 15009
     doi: 10.1051/epjconf/202429615009
     arxiv: '2401.04201'
+    collaboration: JETSCAPE
   - year: 2024
     title: 3D multi-system Bayesian calibration with energy conservation to study
       rapidity-dependent dynamics of nuclear collisions
@@ -597,6 +631,7 @@
     venue: EPJ Web Conf. 296, 05010
     doi: 10.1051/epjconf/202429605010
     arxiv: '2401.00402'
+    collaboration: JETSCAPE (SIMS)
   - year: 2024
     title: Transverse momentum fluctuation in ultra-central Pb+Pb collision at the
       LHC
@@ -618,6 +653,7 @@
     venue: PoS HardProbes2023, 166
     doi: 10.22323/1.438.0166
     arxiv: '2310.20631'
+    collaboration: JETSCAPE
   - year: 2024
     title: A multistage framework for studying the evolution of jets and high-pT probes
       in small collision systems
@@ -625,29 +661,34 @@
     venue: PoS HardProbes2023, 128
     doi: 10.22323/1.438.0128
     arxiv: '2308.02650'
+    collaboration: JETSCAPE
   - year: 2024
     title: Multiscale evolution of heavy flavor in the QGP
     authors: JETSCAPE Collaboration
     venue: PoS HardProbes2023, 100
     doi: 10.22323/1.438.0100
     arxiv: '2307.09640'
+    collaboration: JETSCAPE
   - year: 2024
     title: Effects of multi-scale jet-medium interactions on jet substructures
     authors: JETSCAPE Collaboration
     venue: PoS HardProbes2023, 165
     doi: 10.22323/1.438.0165
     arxiv: '2307.08125'
+    collaboration: JETSCAPE
   - year: 2023
     title: Comprehensive Study of Multi-scale Jet–Medium Interaction
     authors: JETSCAPE Collaboration
     venue: Acta Phys.Polon.Supp. 16, A50
     doi: 10.5506/APhysPolBSupp.16.1-A50
     arxiv: '2212.12188'
+    collaboration: JETSCAPE
   - year: 2021
     title: Determining the jet transport coefficient $\hat{q}$ of the quark-gluon
       plasma using Bayesian parameter estimation
     authors: JETSCAPE Collaboration
     arxiv: '2106.11348'
+    collaboration: JETSCAPE
   - year: 2021
     title: Probing the multi-scale dynamical interaction between heavy quarks and
       the QGP using JETSCAPE
@@ -655,12 +696,14 @@
     venue: PoS HardProbes2020, 067
     doi: 10.22323/1.387.0067
     arxiv: '2009.04946'
+    collaboration: JETSCAPE
   - year: 2021
     title: Constraints on jet quenching from a multi-stage energy-loss approach
     authors: JETSCAPE Collaboration
     venue: PoS HardProbes2020, 150
     doi: 10.22323/1.387.0150
     arxiv: '2009.02410'
+    collaboration: JETSCAPE
   - year: 2021
     title: Momentum-dependent flow fluctuations as a hydrodynamic response to initial
       geometry
@@ -668,6 +711,7 @@
     venue: Nucl.Phys.A 1005, 121982
     doi: 10.1016/j.nuclphysa.2020.121982
     arxiv: '2003.01147'
+    collaboration: ExTrEMe
   - year: 2021
     title: System response to the initial energy-momentum tensor in relativistic heavy-ion
       collisions
@@ -681,12 +725,14 @@
     venue: Nucl.Phys.A 1005, 121920
     doi: 10.1016/j.nuclphysa.2020.121920
     arxiv: '2002.12250'
+    collaboration: JETSCAPE
   - year: 2021
     title: Jet quenching in a multi-stage Monte Carlo approach
     authors: JETSCAPE Collaboration
     venue: Nucl.Phys.A 1005, 122009
     doi: 10.1016/j.nuclphysa.2020.122009
     arxiv: '2002.07124'
+    collaboration: JETSCAPE
   - year: 2021
     title: Effects of initial state fluctuations on the mean transverse momentum
     authors: Gardim, Fernando G., Giacalone, Giuliano, Luzum, Matthew, Ollitrault,
@@ -700,12 +746,14 @@
     venue: Nucl.Phys.A 1005, 121965
     doi: 10.1016/j.nuclphysa.2020.121965
     arxiv: '2002.06643'
+    collaboration: JETSCAPE
   - year: 2021
     title: Revisiting Bayesian constraints on the transport coefficients of QCD
     authors: JETSCAPE Collaboration
     venue: Nucl.Phys.A 1005, 121749
     doi: 10.1016/j.nuclphysa.2020.121749
     arxiv: '2002.05337'
+    collaboration: JETSCAPE (SIMS)
   - year: 2021
     title: $p_T$-dependent multiplicity fluctuations from PCA and initial conditions
     authors: Gardim, Fernando G. et al.
@@ -739,6 +787,7 @@
     venue: MDPI Proc. 10, 5
     doi: 10.3390/proceedings2019010005
     arxiv: '1811.05048'
+    collaboration: ExTrEMe
   - year: 2019
     title: Confronting hydrodynamic predictions with Xe-Xe data
     authors: Giacalone, Giuliano, Noronha-Hostler, Jacquelyn, Luzum, Matthew, Ollitrault,
@@ -857,6 +906,7 @@
     authors: Majorana Collaboration
     venue: Nucl.Phys.B Proc.Suppl. 138, 217
     doi: 10.1016/j.nuclphysbps.2004.11.052
+    collaboration: Other
 - category: PhD Dissertation
   items:
   - year: 2009

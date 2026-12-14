@@ -54,10 +54,21 @@ def parse_inspire_record(record):
             title = " ".join(re.sub(r"<[^>]+>", "", title).split())
 
     authors = ""
+    collaboration = None
     if meta.get("collaborations"):
         collab = meta["collaborations"][0].get("value")
-        if collab and len(meta.get("authors", [])) > 15:
-            authors = f"{collab} Collaboration"
+        if collab:
+            cl = collab.lower()
+            if "extreme" in cl:
+                collaboration = "ExTrEMe"
+            elif "jetscape" in cl:
+                collaboration = "JETSCAPE"
+            elif "fcc" in cl:
+                collaboration = "FCC"
+            else:
+                collaboration = "Other"
+            if len(meta.get("authors", [])) > 15:
+                authors = f"{collab} Collaboration"
     if not authors and meta.get("authors"):
         names = [a.get("full_name") for a in meta["authors"] if a.get("full_name")]
         if names:
@@ -100,6 +111,8 @@ def parse_inspire_record(record):
         entry["doi"] = doi
     if arxiv:
         entry["arxiv"] = arxiv
+    if collaboration:
+        entry["collaboration"] = collaboration
 
     return classify_record(meta), entry
 
